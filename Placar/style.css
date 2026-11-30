@@ -1,0 +1,14 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+    background-image: url('imagem/download.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+button{
+    border-radius: 10px;
+    width: 10%;
+    background-color: rgb(71, 83, 255)
+}

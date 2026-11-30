@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <title>Distribuição de Times e Placar Interativo</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Distribuição de Times e Placar Interativo</h1>
+        
+        <h2>Distribuição Aleatória de Jogadores em Times</h2>
+        <p>Clique no botão para embaralhar e dividir os jogadores em dois times (CT e TR).</p>
+        <button onclick="gerarTimes()">Gerar Times</button>
+        
+        <div class="time" id="timeA">
+            <h2>Time CT</h2>
+            <p>Ainda não gerado.</p>
+        </div>
+        
+        <div class="time" id="timeB">
+            <h2>Time TR</h2>
+            <p>Ainda não gerado.</p>
+        </div>
+        
+       
+        <h2>Placar Interativo</h2>
+        <div class="team-selection">
+            <select id="team1-select">
+                <option value="">Escolha ou cadastre Equipe 1</option>
+                <option value="Equipe CT">Equipe CT</option>
+                <option value="Equipe TR">Equipe TR</option>
+                <option value="Espectador">Espectador</option>
+            </select>
+            <input type="text" id="team1-custom" placeholder="Ou cadastre nova equipe">
+            <select id="team2-select">
+                <option value="">Escolha ou cadastre Equipe 2</option>
+                <option value="Equipe CT">Equipe CT</option>
+                <option value="Equipe TR">Equipe TR</option>
+                <option value="Espectador">Espectador</option>
+            </select>
+            <input type="text" id="team2-custom" placeholder="Ou cadastre nova equipe">
+            <button id="start-btn">Iniciar Partida</button>
+        </div>
+        
+        <div class="scoreboard" id="scoreboard" style="display: none;">
+            <div class="team">
+                <h2 id="team1-name">Equipe 1</h2>
+                <div class="score" id="team1-score">0</div>
+                <div class="controls">
+                    <button class="score-btn" data-team="1" data-change="1">+1</button>
+                    <button class="score-btn" data-team="1" data-change="2">+2</button>
+                    <button class="score-btn" data-team="1" data-change="-1">-1</button>
+                </div>
+            </div>
+            <div class="team">
+                <h2 id="team2-name">Equipe 2</h2>
+                <div class="score" id="team2-score">0</div>
+                <div class="controls">
+                    <button class="score-btn" data-team="2" data-change="1">+1</button>
+                    <button class="score-btn" data-team="2" data-change="2">+2</button>
+                    <button class="score-btn" data-team="2" data-change="-1">-1</button>
+                </div>
+            </div>
+        </div>
+        
+        <button id="reset-btn" style="display: none;">Reiniciar Placar</button>
+        
+        <div class="history" id="history" style="display: none;">
+            <h3>Histórico de Eventos</h3>
+            <ul id="history-list"></ul>
+        </div>
+    </div>
+    <img src="imagem/download.jpg">
+</body>
+</html>
